@@ -2,7 +2,7 @@
 
 ## Database Schema Design
 
-![databse schema](image-1.png)
+![CollaBash](https://github.com/user-attachments/assets/5d6684ee-918b-4fa4-8c7f-fccb4576b966)
 
 
 ## API Documentation
