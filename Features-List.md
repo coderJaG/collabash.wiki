@@ -31,3 +31,7 @@
 * Admin users should be able to view pot details.
 * Admin users should be able to update pot details.
 * Admin users should be able to delete a pot.
+
+## Key
+* A collabash is like a portfolio.
+* A pot is similar to a money pool.
