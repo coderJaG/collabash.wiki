@@ -41,7 +41,7 @@
     
     * As a user:
         * cannot view users page
-* A logged out user cannot view users page regardles of role
+* A logged out user cannot view users page regardless of role
 
 ## Viewing Profile Page
 * When on the /users/:userId page:
@@ -64,18 +64,16 @@
     * view all active pots
     * view all inactive pots
     * create new pots
+    * view pot's details.
+    * delete a pot that is not yet active.
+    * edit active pots.
+    * delete a pot that is not yet active.
+    * start/activate a pot.
+    * stop/deactivate a pot.
     
-* A logged out admin should not be able to view the pots page
-* A logged in user should not be able to view the pots page
-* A logged out user should not be able to view the pots page
-
-## Viewing Pots Details page
-* When on the /pots/:potId page:
-* A logged in admin should be able to:
-    * view pot's details
-    * delete a pot that is not yet active
-    * edit active pots
-    * delete a pot that is not yet active
-    * start/activate a pot
-    * stop/deactivate a pot
-    
+* A logged out admin should not be able to view the pots page.
+* A logged in user should not be able to view the pots page.
+* A logged out user should not be able to view the pots page.
+* A logged in user should be able to:
+    * view pot's details for pots they are associated with.
+    * Transfer money to pot that they are associated with.
