@@ -32,12 +32,7 @@
         * I can create a user
         * I can delete a user
         * I can add a user to a pot
-        * I can remove a user from a pot
-   
-    * As a manager:
-        * I can view all users 
-        * I can search for users
-       
+        * I can remove a user from a pot    
     
     * As a user:
         * cannot view users page
@@ -53,10 +48,6 @@
         * I can add a user to a pot
         * I can remove a user from a pot
         * I can approve/deny a user's request to be added to a pot
-   
-    * As an manager:
-        * I can view a user's profile
-        * I can edit a user's profile
 
 ## Viewing Pots page
 * When on the /pots page:
