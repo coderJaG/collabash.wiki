@@ -48,6 +48,10 @@
         * I can add a user to a pot
         * I can remove a user from a pot
         * I can approve/deny a user's request to be added to a pot
+    * As a user:
+        * cannot view users by id page
+* A logged out user cannot view users by id page regardless of role
+
 
 ## Viewing Pots page
 * When on the /pots page:
