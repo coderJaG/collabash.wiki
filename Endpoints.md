@@ -297,7 +297,7 @@ Returns a user by id.
         "email": "john.smith@gmail.com",
         "username": "JohnSmith",
         "role": "banker",
-        "InPots": [
+        "PotsJoined": [
                 {
                     "id": 1,
                     "name": "Cash Pot",
